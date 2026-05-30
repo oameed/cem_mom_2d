@@ -1,0 +1,11 @@
+{
+
+"name"      : "cylinderTMz",
+"freq"      : 300e6        ,
+"radius"    : 1            ,
+"angle_deg" : 0            ,
+"amplitude" : 1            ,
+"plot_ax_x" : "Angle (Deg)",
+"plot_ax_y" : "mA/m" 
+
+}

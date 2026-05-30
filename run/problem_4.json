@@ -1,0 +1,9 @@
+{
+
+"name"      : "rod",
+"freq"      : 0    ,
+"amplitude" : 1    ,
+"plot_ax_x" : "Length (m)",
+"plot_ax_y" : "pC/m" 
+
+}
